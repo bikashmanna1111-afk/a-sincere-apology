@@ -1,0 +1,295 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>A Sincere Apology</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background: #f5f1e9;
+    font-family: Georgia, 'Times New Roman', serif;
+    color: #403c36;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    background: #fffefa;
+    padding: 55px 45px;
+    border: 1px solid #e8e0d4;
+    box-shadow: 0 15px 50px rgba(80,65,45,0.08);
+    text-align: center;
+    border-radius: 4px;
+}
+
+.top-line {
+    width: 45px;
+    height: 2px;
+    background: #a58b6b;
+    margin: 0 auto 30px;
+}
+
+.subtitle {
+    font-family: Arial, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    font-size: 11px;
+    color: #9b8a76;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: clamp(30px, 6vw, 43px);
+    font-weight: normal;
+    line-height: 1.3;
+    margin-bottom: 20px;
+}
+
+.intro {
+    color: #81796f;
+    font-size: 16px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.envelope {
+    width: 120px;
+    height: 85px;
+    margin: 0 auto 30px;
+    background: #e9dfd0;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    cursor: pointer;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+.envelope:hover {
+    transform: translateY(-5px);
+}
+
+button {
+    border: 1px solid #a58b6b;
+    background: transparent;
+    color: #685943;
+    padding: 14px 30px;
+    font-size: 13px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: 0.3s;
+    font-family: Arial, sans-serif;
+}
+
+button:hover {
+    background: #a58b6b;
+    color: white;
+}
+
+#letter {
+    display: none;
+    text-align: left;
+    margin-top: 40px;
+    padding-top: 30px;
+    border-top: 1px solid #e8e0d4;
+    animation: appear 1s ease;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.letter-heading {
+    text-align: center;
+    font-size: 25px;
+    font-weight: normal;
+    margin-bottom: 30px;
+    color: #806b51;
+}
+
+#letter p {
+    font-size: 16px;
+    line-height: 1.95;
+    margin-bottom: 19px;
+    color: #514b43;
+}
+
+.signature {
+    margin-top: 30px;
+    text-align: right;
+    color: #806b51;
+    line-height: 1.8;
+}
+
+.final-note {
+    text-align: center;
+    font-style: italic;
+    color: #927b60;
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 1px solid #e8e0d4;
+}
+
+.footer {
+    margin-top: 40px;
+    font-family: Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 2px;
+    color: #aaa093;
+}
+
+@media(max-width: 500px) {
+    .container {
+        padding: 40px 23px;
+    }
+
+    #letter p {
+        font-size: 15px;
+    }
+}
+
+@media(prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+
+    <div class="top-line"></div>
+
+    <div class="subtitle">A Personal Note</div>
+
+    <h1>Something I Wanted to Say</h1>
+
+    <p class="intro">
+        Sometimes, a simple apology deserves more
+        than just a few words in a message.
+    </p>
+
+    <div class="envelope" onclick="openLetter()" aria-label="Open the letter">
+        ✉
+    </div>
+
+    <button id="openButton" onclick="openLetter()">
+        READ MY LETTER
+    </button>
+
+    <section id="letter">
+
+        <h2 class="letter-heading">
+            I'm Truly Sorry
+        </h2>
+
+        <p>Hi,</p>
+
+        <p>
+            I wanted to take a moment to sincerely apologise
+            for my behaviour that day. I hope you won't
+            take it to heart.
+        </p>
+
+        <p>
+            Recently, I was going through a difficult phase.
+            I couldn't make it to the final merit list for
+            the Sub-Inspector job by just one mark.
+            It was quite disappointing for me, and I was
+            feeling extremely frustrated.
+        </p>
+
+        <p>
+            Unfortunately, I allowed that frustration
+            to affect the way I behaved. I know that
+            being disappointed is never an excuse
+            for behaving badly with someone.
+        </p>
+
+        <p>
+            You didn't deserve that behaviour, and
+            I'm genuinely sorry if my words or actions
+            hurt you in any way.
+        </p>
+
+        <p>
+            I cannot change what happened that day,
+            but I can acknowledge my mistake and
+            try to be more thoughtful in the future.
+        </p>
+
+        <p>
+            I don't expect you to forget everything
+            immediately. I just wanted you to know
+            that I regret my behaviour and sincerely
+            hope we can move past that unpleasant moment.
+        </p>
+
+        <p>
+            If you ever feel comfortable, we can talk.
+            You can call me whenever you wish.
+            I'd be happy to hear from you.
+        </p>
+
+        <div class="signature">
+            With sincere apologies,<br>
+            Bikash.
+        </div>
+
+        <div class="final-note">
+            "A mistake does not define a person.
+            What matters is having the courage
+            to acknowledge it."
+        </div>
+
+    </section>
+
+    <div class="footer">
+        WRITTEN WITH SINCERITY
+    </div>
+
+</main>
+
+<script>
+function openLetter() {
+    const letter = document.getElementById("letter");
+    const button = document.getElementById("openButton");
+
+    letter.style.display = "block";
+    button.style.display = "none";
+
+    letter.scrollIntoView({
+        behavior: "smooth",
+        block: "start"
+    });
+}
+</script>
+
+</body>
+</html>
